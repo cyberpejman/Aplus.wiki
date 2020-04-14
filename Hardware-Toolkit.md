@@ -1,6 +1,7 @@
 ## Essential Technician Tools
 
-
+* Console Cable
+* HDMI Cable
 * Screw drivers 
 * Multimeter 
 * Wire cutters 
@@ -10,7 +11,8 @@
 * Cable stripper
 *  Standard technician toolkit
 * ESD strap
-*  Thermal paste Cable 
-* tester Cable 
-* toner WiFi analyzer
+*  Thermal paste 
+* Cable tester  
+* Cable toner 
+* WiFi analyzer
 *  SATA to USB connectors 
