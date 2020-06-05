@@ -11,5 +11,6 @@
 * [Dell](https://www.dell.com/support/home/us/en/04/?app=drivers&lwp=rt)
 * [HP](https://support.hp.com/us-en/drivers)
 * [Intel](https://downloadcenter.intel.com/) 
+* [Lenovo](https://pcsupport.lenovo.com/sv/en/) 
 
 
